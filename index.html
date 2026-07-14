@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portofolio Andika</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+
+.logo{
+    color:#38bdf8;
+    font-size:25px;
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+
+
+
+/* Home */
+
+.home{
+
+    min-height:90vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:40px;
+
+}
+
+
+.home-text h1{
+
+    font-size:45px;
+
+}
+
+
+.home-text span{
+
+    color:#38bdf8;
+
+}
+
+
+.home-text p{
+
+    margin-top:10px;
+    font-size:18px;
+
+}
+
+
+
+.profile{
+
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+
+}
+
+
+
+
+button{
+
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    background:#38bdf8;
+    color:black;
+    font-weight:bold;
+
+}
+
+
+button:hover{
+
+    background:white;
+
+}
+
+
+
+/* Section */
+
+section{
+
+    padding:60px 50px;
+
+}
+
+
+.title{
+
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+
+
+/* About */
+
+
+.about{
+
+    background:#1e293b;
+    text-align:center;
+
+}
+
+
+
+
+/* Project */
+
+
+.project-list{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+
+.card{
+
+    background:#1e293b;
+    width:250px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+
+}
+
+
+.card:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* Contact */
+
+
+.contact{
+
+    background:#111827;
+    text-align:center;
+
+}
+
+
+input,textarea{
+
+    width:80%;
+    padding:12px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+
+}
+
+
+
+footer{
+
+    text-align:center;
+    padding:20px;
+    background:#020617;
+
+}
+
+
+
+
+@media(max-width:700px){
+
+    .home{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+
+    nav{
+
+        flex-direction:column;
+        gap:20px;
+
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav>
+
+<h2 class="logo">
+Andika
+</h2>
+
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#project">Project</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+
+</nav>
+
+
+
+
+
+<!-- Home -->
+
+
+<section class="home" id="home">
+
+
+<div class="home-text">
+
+
+<h1>
+Halo, Saya <span>Andika</span>
+</h1>
+
+
+<p>
+Web Developer Pemula | Pelajar PPLG
+</p>
+
+
+
+<button onclick="pesan()">
+Kenalan
+</button>
+
+
+
+<!-- Tombol Download CV -->
+
+<a href="CV.pdf.pdf" download>
+
+<button>
+Download CV
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+<img class="profile" 
+src="dika.jpg.JPG"
+alt="Foto Profil">
+
+
+</section>
+
+
+
+
+
+
+<!-- About -->
+
+
+<section class="about" id="about">
+
+
+<h2 class="title">
+Tentang Saya
+</h2>
+
+
+<p>
+
+Saya adalah siswa SMK jurusan Pengembangan perankat Lunak dan GIM.
+Saya mempelajari HTML, CSS,, PHP, dan MySQL.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Project -->
+
+
+<section id="project">
+
+
+<h2 class="title">
+Project Saya
+</h2>
+
+
+
+<div class="project-list">
+
+
+
+<div class="card">
+
+<h3>
+Website Portfolio
+</h3>
+
+<p>
+Membuat website portopolio
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+Aplikasi pengaduan
+</h3>
+
+<p>
+Membuat aplikasi pengaduan masyarakat sederhana
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+aplikasi perpustakaan
+</h3>
+
+<p>
+merancang aplikasi perpustakaan
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- Contact -->
+
+
+
+
+<h2 class="title">
+Contact
+</h2>
+
+
+
+<!-- Contact -->
+
+<section class="contact" id="contact">
+
+    <h2 class="title"></h2>
+
+    <div class="contact-info">
+
+        <p>
+            📷 Instagram :
+            <a href="https://instagram.com/zinjun435" target="_blank">
+                @usernamekamu
+            </a>
+        </p>
+
+        <p>
+            📧 Email :
+            <a href="dariuszilit123.com">
+                emailkamu@gmail.com
+            </a>
+        </p>
+
+        <p>
+            📘 Facebook :
+            <a href="https://facebook.com/yao lin" target="_blank">
+                Nama Facebook Kamu
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Andika Portfolio
+</p>
+
+</footer>
+
+
+
+
+
+
+<script>
+
+
+function pesan(){
+
+alert("Halo, terima kasih sudah mengunjungi portfolio saya!");
+
+}
+
+
+
+function kirim(){
+
+alert("Pesan berhasil dikirim!");
+
+}
+
+
+
+</script>
+
+
+</body>
+</html>
